@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Markdown → PDF</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">MD</span>
+      <h1>Markdown to PDF</h1>
+    </div>
+    <div class="actions">
+      <input id="title" type="text" placeholder="Document title" value="Document" />
+      <button id="previewBtn" class="btn ghost">Preview</button>
+      <button id="downloadBtn" class="btn primary">Download PDF</button>
+    </div>
+  </header>
+
+  <main class="split">
+    <section class="pane">
+      <div class="pane-head">
+        <span>Markdown</span>
+        <div class="pane-actions">
+          <button id="sampleBtn" class="link">Load sample</button>
+          <button id="clearBtn" class="link">Clear</button>
+        </div>
+      </div>
+      <textarea id="editor" spellcheck="false" placeholder="# Hello world&#10;&#10;Write some **markdown**..."></textarea>
+    </section>
+    <section class="pane">
+      <div class="pane-head"><span>Preview</span><span id="status" class="status"></span></div>
+      <iframe id="preview" title="preview"></iframe>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
